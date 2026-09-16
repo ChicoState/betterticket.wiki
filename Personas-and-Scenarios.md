@@ -1,5 +1,3 @@
-Welcome to the betterticket wiki!
-
 **1. IT team member:**
 
 **Ninian**
