@@ -1,6 +1,7 @@
 Welcome to the betterticket wiki!
 
-**1. IT team member: **
+**1. IT team member:**
+
 **Ninian**
 
 <img width="275" height="330" alt="image" src="https://github.com/user-attachments/assets/78b53613-dbe7-483f-8299-a2e3d1ca5861" />
@@ -11,15 +12,19 @@ _Scenario:_ Ninian never worked in a tech role so ticketing systems are very new
 
 
 **2. University Student:**
+
 **Bob**
+
 <img width="275" height="330" alt="image" src="https://github.com/user-attachments/assets/fe16efe7-e54b-47a8-baa0-7695fe44c824" />
 
 **Persona:** Is a computer science freshman student. Studying Computer Animation and Design. Eager to learn and get started building games. He has always played games since he can remember. Got his first computer at age 12. Before his computer he would watch Minecraft and play on youtube. He enjoyed the intricacies of the game and world building. Once he got his computer he installed minecraft then later discovered about modding the game. So Bob knows his way around computers and installing softwares. 
 
 **Scenario:** Since Bob only has a tower machine. No money for a laptop. He seeked out loaners. They just got a brand new loan computer for MESA. Little did they know Bob doesn't have many privileges to download the required software by himself. They are told to submit a ticket to the IT department. Yet multiple times when they submitted a ticket. It takes days to be resolved. Sometimes the links don't even work. He is frustrated by how plain and dead the ticketing responses are.Even though Bob understands computers, he cannot troubleshoot many problems himself because he lacks administrator privileges.Delays can prevent him from completing classwork on time.
  
-**3.  University Faculty: **
+**3.  University Faculty:**
+
 **Brian**
+
 <img width="275" height="254" alt="image" src="https://github.com/user-attachments/assets/d56134e8-5716-45ff-a7b4-32c71f8763ff" />
 
 _Persona:_ Is a computer science professor who was hired recently at University of California, Berkeley. He teaches multiple computer science courses like data structures and algorithms, high performance computing, and machine learning, and is still getting used to connecting to the university VPN that is used in the labs. Brian has been teaching for ten years at Sacramento State and is passionate about research in the machine learning area, collaborating with students and used to the previous university system that did not require connecting to the VPN to access certain websites or ssh into the university-shared linux system. Despite his background in computer science, he does not like going through multiple steps to do a certain task. He always prefers shortcuts or easier methods to accomplish a task without losing time that could be used on another task. 
@@ -27,7 +32,9 @@ _Persona:_ Is a computer science professor who was hired recently at University 
 _Scenario:_ Brian is quite tired and frustrated after a long day in his office working on his laptop. He is trying to connect to the university Linux system to work on his Kickstarter crowdfunding recommendation engine but is unable to access the university resources. He uses the handbook given to him to look through the steps for connecting to the university VPN so he can run his research project using university resources. However, he is unable to connect because he receives an error whenever he clicks “Connect.” Brian searches Google and the university knowledge base for a solution but is still unsuccessful. Before his day ends, he decides to create a ticket through UC Berkeley's IT help desk platform. However, he receives no response or update by 5 PM, while his ticket remains open. As a result, Brian is unable to make progress on his research work that day.
 
 **4. Guest**
+
 **Tanya**
+
 <img width="275" height="275" alt="image" src="https://github.com/user-attachments/assets/fba57811-5630-4101-96e0-9a1abe27bbb7" />
 
 _Persona:_ Tanya is a 20 year old ex-Chico State Student who transferred to Stanford University in the second year of her old school. She is currently a full-time student majoring in Accounting and working on an internship part-time job at a local company as a firm bookkeeper. She likes to keep a record of everything that is done. She is not great with IT systems and likes keeping all projects she did previously for her resume.
