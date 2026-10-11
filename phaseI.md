@@ -18,4 +18,4 @@ BetterTicket is an IT ticketing system management service designed to improve ef
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+Some of the limitations that we faced in our research was limited selection of existing IT ticketing systems. While we do have many competitors we chose a select few to gather insights from. Our findings may not represent every feature or approach available in the market. In our heuristic evaluations were based on our team's assessment of competing systems. Our findings may be subjective as not all sizes fit all. Different users may experience usability issues differently. We had limited direct user feedback meaning that some of the assumptions about user preferences still need to be validated through user testing.
