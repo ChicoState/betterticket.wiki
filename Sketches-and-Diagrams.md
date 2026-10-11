@@ -1,6 +1,6 @@
 # Sketches
 
 ## Converged Team Sketch (User and IT admin end)
-<img width="1000" height="2000" alt="IMG_2777" src="https://github.com/user-attachments/assets/23cbf031-ed94-4e3f-b0bb-c8ade997ff28" />
+<img width="800" height="1000" alt="IMG_2777" src="https://github.com/user-attachments/assets/23cbf031-ed94-4e3f-b0bb-c8ade997ff28" />
 
 !!!Give context by explaining each sketch image!!!
