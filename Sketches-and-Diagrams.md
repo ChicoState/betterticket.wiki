@@ -11,16 +11,16 @@ This is the initial workflow Sketch for user-end made by Anna Sehgal for the use
   - User creates ticket from Request Ticket button, where there is a searchable option for ticket, and filter option to find a particular ticket. Users can see previous request in a Chronological order with status open, in-progress, and closed.
 - If user creates a request ticket option, then they are redirected to a page to fill out information to create a ticket such as: First Name, Last Name, Subject, Description, Attachments, and a submit button to submit it.
 - Then a general workflow (not finished) was created which displays a particular ticket created with User's Name, edit option to edit details about ticket, a placeholder box where user information about issue is present. Also there is an Add Option option to add further details or reply to IT team's questions. On the right side, it is a rough workflow chart of updates that are: 
-1. Ticket created date, username, #ID, Priority
-2. Status of Ticket
-3. Assigned to: TDB (in 24 hours) - with a given timeline if AI agent is not able to resolve the issue
-4. AI is working - if discovered that there is response in Knowledge base then it would give it, otherwise, it would change Status to Open.
-5. Ticket Opened Date by real person who it is assigned to
-6. Status Update: Working on it
-7. Updates provided as they are working on it
-8. Prompt user to ask if it is resolved Yes or No
-  * If Yes: Close ticket
-  * If No: Continue Ticket workflow with status updates and close finally after prompt when user responds Yes
+  1. Ticket created date, username, #ID, Priority
+  2. Status of Ticket
+  3. Assigned to: TDB (in 24 hours) - with a given timeline if AI agent is not able to resolve the issue
+  4. AI is working - if discovered that there is response in Knowledge base then it would give it, otherwise, it would change Status to Open.
+  5. Ticket Opened Date by real person who it is assigned to
+  6. Status Update: Working on it
+  7. Updates provided as they are working on it
+  8. Prompt user to ask if it is resolved Yes or No
+    * If Yes: Close ticket
+    * If No: Continue Ticket workflow with status updates and close finally after prompt when user responds Yes
 
 
 ## Converged Team Sketch (User and IT admin end):
