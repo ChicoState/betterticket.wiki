@@ -9,7 +9,7 @@
 
 # User-Centered Design Artifacts
 * [Personas and Scenarios](https://github.com/ChicoState/betterticket/wiki/Personas-and-Scenarios)
-* [Sketches and Diagrams](https://github.com/ChicoState/betterticket/wiki/Sketches-and-Diagrams)
+* [Sketches and Diagrams](https://github.com/ChicoState/betterticket/wiki/Sketches)
 * [Wireframes](https://github.com/ChicoState/betterticket/wiki#) - Coming Soon
 * [Prototype](https://github.com/ChicoState/betterticket/wiki#) - Coming Soon
 
