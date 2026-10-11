@@ -2,7 +2,7 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+BetterTicket is an IT ticketing system management service designed to improve efficiency and transparency of IT support services. We are trying to address limited communication and vagueness of ticket updates. As well as simplify ticketing user interface interaction. In Phase I, the team conducted competitive analyses and heuristic evaluation to identify common pain points for users and identify core features that work. We soon developed user personas and scenarios and low-fidelity sketches and diagrams to better under user need and establish initial designs focused on simplicity and usability. Adhering to the constant changing atmosphere of user user needs. 
 
 ## Methods
 
