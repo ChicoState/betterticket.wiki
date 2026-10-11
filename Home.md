@@ -20,7 +20,7 @@ BetterTicket is an IT help desk ticketing system designed to simplify ticket cre
 *** Heuristic evaluations** of our close competitors, we have identified key weaknesses; being in interface complexity, error tolerance and overall streamline usability most competitors seem to overcomplicate their user experience. These findings are establishing our guidelines for building and improving our service.
 * Users of this type of service prefer a streamlined and efficient ticketing system which in their experience provides clear and detailed updates throughout the ticket process. Rather than vague answers and lack of issue resolution. Transparency and communication are vital for the user. They want to understand issues being resolved and given steps in case it happens again. 
 * **Personas and scenarios** were created to reinforce findings and our evaluations by creating narratives of our potential users. Covering both sides of the ticket progress from the team member to the end user in hopes of fixing their problem. 
-* **Low-fidelity**** sketches and diagrams** have been created to establish an initial visual direction for our service, emphasizing simplicity and flexibility. These designs allow for continuous adjustments as user needs and project requirements evolve. 
+* ****Low-fidelity**** sketches and diagrams**** have been created to establish an initial visual direction for our service, emphasizing simplicity and flexibility. These designs allow for continuous adjustments as user needs and project requirements evolve. 
 
 
 [Full Phase I report](https://github.com/ChicoState/betterticket/wiki/phaseI/)
