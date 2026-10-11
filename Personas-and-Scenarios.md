@@ -40,7 +40,7 @@ Is a 56 year old, computer science professor who was hired recently at Universit
 * Receive timely updates on support tickets.
 
 
-## **4. Guest**
+## **4. Guest:**
 
 ### **Tanya** 
 
@@ -71,6 +71,6 @@ Since Bob only has a tower machine. No money for a laptop. He seeked out loaners
 Brian is quite tired and frustrated after a long day in his office working on his laptop. He is trying to connect to the university Linux system to work on his Kickstarter crowdfunding recommendation engine but is unable to access the university resources. He uses the handbook given to him to look through the steps for connecting to the university VPN so he can run his research project using university resources. However, he is unable to connect because he receives an error whenever he clicks “Connect.” Brian searches Google and the university knowledge base for a solution but is still unsuccessful. Before his day ends, he decides to create a ticket through UC Berkeley's IT help desk platform. However, he receives no response or update by 5 PM, while his ticket remains open. As a result, Brian is unable to make progress on his research work that day.
 
 
-## **4. Guest** **Tanya**
+## **4. Guest:** **Tanya**
 
 Tanya lost access to her previous email and account linked with Chico State and wants to show a project she worked on to her new professor at Stanford University that she has a meeting with the professor in two days. Yet she needs access to her old documents that are behind the authentication of her google drive which she needs access again to her email. However, she finds out her email was deleted, is unable to access her previous work, and wants to recover it. She creates a ticket at the IT desk portal to seek further information to see if recovery is possible. She wants to get an update if her ticket was viewed and get updates as soon as possible.
