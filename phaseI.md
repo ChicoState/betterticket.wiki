@@ -6,7 +6,24 @@ BetterTicket is an IT ticketing system management service designed to improve ef
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+The team performed several research methods to understand similar applications, potential users, and identify improvements for BetterTicket. Some of the methods explored are competitive analysis, heuristic evaluation, and creation of personas and scenarios for finding improvements in design for user experience. 
+
+The first research  method we conducted is the **competitive analysis** where it analyzed the strengths, weaknesses, quality, price, and form of platform used for IT support systems through research and selected four different competitors: Chico State IT support and CatBot, Zendesk, Kayako, and Freshdesk. We also analyzed different features available related to Artificial Intelligence integration, AI and automated response, ticket updates and management, cost of operation, integration, organization using at enterprise level, university, office, etc., and related information which identifies useful features and current limitations that need to be addressed, which could be improved with the design of BetterTicket.
+The second research conducted through individual ratings (from 1-10 where 1 = Poor Score and 10 = Excellent Score) was **heuristic evaluation**. Our team explored the four competitors selected in the competitive analysis and selected Zendesk to evaluate the design, overall usability, in-depth testing of both user and IT team environment to discover areas for improvement through individual scoring and reasoning for each heuristic. The following heuristics were used in our evaluation: 
+* Visibility of System Status
+* Match between system and the real world
+* User control and freedom
+* Consistency and standards
+* Error prevention
+* Recognition rather than recall
+* Flexibility and efficiency of use
+* Aesthetic and minimalist design
+* Help users recognize, diagnose, and recover from errors
+* Help and documentation
+After finishing the individual evaluation and scoring, the heuristics scores were compared with reasoning behind to come to a common score for each heuristic.
+
+The third method we used was creation of **personas and scenarios** to better understand potential BetterTicket users about how they would interact with the system, with different backgrounds, goals, challenges faced by the users. For each individual persona, a scenario was created to show how they would interact with the IT support system, delayed response during time-sensitive situations, and technical issues faced such as VPN issues, needing access to old account information, and getting access to software. We included what they need or want to accomplish to better understand different users.
+
 
 ## Findings
 
