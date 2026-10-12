@@ -3,7 +3,7 @@
 BetterTicket is an IT help desk ticketing system designed to simplify ticket creation, tracking, and communication between users and IT staff.  The goal of this product is to improve IT efficiency through a cleaner system, easier workflows, clearer updates, and faster response times for users.
 
 # UX Team Members
-* [Anna Sehgal](https://annasehgal.github.io/ux-annasehgal/) - !!!List of Person A's primary contributions!!!
+* [Anna Sehgal](https://annasehgal.github.io/ux-annasehgal/) - Contributed to competitive analysis, heuristic evaluation and analysis, initial and converged sketches with descriptions, personas and scenarios, findings related to personas and scenarios, the methods section, and the report.
 * [Alexes Gonzalez](https://sudo-ag.github.io/ux-journal-sudo-ag/) - !!!List of Person B's primary contributions!!!
 * [Kenshin Kt Chue](https://kkchue.github.io/ux-kkchue/) - !!!List of Person C's primary contributions!!!
 
