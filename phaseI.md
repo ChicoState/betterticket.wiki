@@ -29,7 +29,9 @@ The third method we used was creation of **personas and scenarios** to better un
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+
+Through personas and scenarios, we were able to successfully identify issues, needs, and goals of potential users of BetterTicket IT helpdesk system, and the features that are important for their experience. Due to varied types of scenarios, it was discovered that IT staff would need a simpler way to manage tickets without clutter, which is each to understand. For students, faculty, and employees, there is a time-based need due to deadlines, need for access to resources, and support to address technical issues which affects their overall workflow. In addition, guest persona findings go in detail about accessibility of systems for former-affiliated students or faculty and other users outside a community, especially when they need help recovering account access or retrieving old files. These findings helped us understand different user needs that needs to be addressed such as accessibility, organized ticket tracking, faster response, and support available for different types of users.
+
 
 ## Conclusions
 
