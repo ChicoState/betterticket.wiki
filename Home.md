@@ -5,7 +5,7 @@ BetterTicket is an IT help desk ticketing system designed to simplify ticket cre
 # UX Team Members
 * [Anna Sehgal](https://annasehgal.github.io/ux-annasehgal/) - Contributed to competitive analysis, heuristic evaluation and analysis, initial and converged sketches with descriptions, personas and scenarios, findings related to personas and scenarios, the methods section, and the report.
 * [Alexes Gonzalez](https://sudo-ag.github.io/ux-journal-sudo-ag/) - !!!List of Person B's primary contributions!!!
-* [Kenshin Kt Chue](https://kkchue.github.io/ux-kkchue/) - !!!List of Person C's primary contributions!!!
+* [Kenshin Kt Chue](https://kkchue.github.io/ux-kkchue/) - Contributed to the competitive analysis of existing IT ticketing systems, conducted a heuristic evaluation of Zendesk, helped write the Phase I Findings and Conclusions sections, and reviewed the project documentation for errors and improvements.
 
 # User-Centered Design Artifacts
 * [Personas and Scenarios](https://github.com/ChicoState/betterticket/wiki/Personas-and-Scenarios)
