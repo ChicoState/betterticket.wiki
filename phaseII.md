@@ -18,4 +18,4 @@
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+The team did not receive enough user cognitive feedback as we hoped. Limiting our scope to the feedback we did receive. Furthermore, we are limited in tackling our missing gaps in our product due to that. Time was a limitation. We are almost complete with all our wireframes so we receive feedback for certain ones and now with the addition of more. We would have to conduct another evaluation to ensure our conceptual model closely matches our users' mental model. Translating our user stories and personas onto a visual design has been tedious since through design we are trying to convey the stories that begin to be addressed through our design.
