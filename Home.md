@@ -29,7 +29,7 @@ BetterTicket is an IT help desk ticketing system designed to simplify ticket cre
 # Phase II: Refining interaction and designing wireframes
 ### Executive Summary
 
-!!!Put phase II Executive Summary here!!!
+BetterTicket UX team began the visual development of the prototype through the media of wirefirms. Specifically using figma for visual ux design. The team had made incremental progress in the design of how the product will look in the early stages, putting our ideas of visual design to something tangible which could later lead us to conduct more evaluations of the interaction of our users using the product. With that once we created a rough draft of our wireframes and layout of how the website would be laid out we conducted a cognitive walkthrough in essence a peer review conducted by a third party team to get an unbiased opinion of user experience interaction. Overall positive inputs with users claiming the sequential process of { } lead the user in the way we hoped for. With some minor suggestions of including more simplified textology onto our product as well as more user feedback(e.g “does the page show a toast or notification that this request was sent? Does he get sent back to the home page afterwards? Or does it leave him hanging on the request for a ticket page?”) The main focus of the next sprint is to address these user requests off the cognitive walkthrough.
 
 [Full phase II report](https://github.com/ChicoState/betterticket/wiki/phaseII/)
 
