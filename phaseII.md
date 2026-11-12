@@ -2,7 +2,11 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+Our previous phase left the team with a better understanding of what we wanted BetterTicket to accomplish and what users may need from an IT ticketing system. At the beginning of this sprint, the website was successfully running locally, and the Software Engineering team had a general idea of which pages needed to be added based on our user stories.
+
+During this phase, our team focused on developing and refining the user stories to better represent what users would need from the website. We also examined the website's workflow and compared it with our original designs because there were some differences between the designs and the current product.
+
+The main purpose of this phase was to better understand these differences and determine how the website, user stories, and our designs could align with the intended user experience. We also continued developing our wireframes and used feedback from the cognitive walkthrough to identify areas of the design that could be improved as BetterTicket moves toward a higher-fidelity prototype.
 
 ## Methods
 
@@ -14,7 +18,13 @@
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+Through our findings, we learned how to translate the team's initial ideas into more tangible design artifacts. We began by developing a better understanding of what we wanted BetterTicket to accomplish. Our previous competitor research helped us identify strengths and weaknesses in existing ticketing systems, while our user stories, personas, and scenarios helped us better understand what potential users may need or expect from BetterTicket. These findings helped guide the development of our wireframes and establish a stronger foundation for future higher-fidelity prototypes.
+
+Based on the results from this phase, our design recommendations focus on keeping BetterTicket simple and easy to navigate for the different types of users identified through our personas and scenarios. Feedback from the cognitive walkthrough showed that some of the wording and workflow within our wireframes could be made clearer. These findings can guide revisions as we continue developing the prototype.
+
+Our findings also support providing clear system feedback throughout BetterTicket. For example, after a user submits a request, the system should provide a notification or confirmation message so the user knows that the action was successful. Providing this type of feedback can reduce uncertainty and make the overall workflow easier for users to understand.
+
+As BetterTicket continues to develop, our user stories, personas, scenarios, cognitive walkthrough feedback, and previous competitor research will continue to guide decisions about the website's pages, features, navigation, and overall workflow. These recommendations will help us refine the wireframes and move toward a more complete and user-centered version of BetterTicket.
 
 ## Caveats
 
