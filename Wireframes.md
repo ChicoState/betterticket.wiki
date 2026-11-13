@@ -9,3 +9,11 @@ The entry point for everyone. Username and password fields, a Login button, a Fo
 Forgot Password frame
 
 The user enters their email and presses Reset Password. Per the annotation on the frame, they are then redirected and told they will receive an email with reset instructions. After that they return to Login
+
+<img width="1600" height="1137" alt="It ticket dashboard" src="https://github.com/user-attachments/assets/d304a4be-4557-45a0-ba5c-b6c714e0a4c8" />
+
+Team Dashboard frame
+
+The team's view of all tickets. A sidebar links to Tickets, Apps/tools, Messages, and Voice Channel, and a + button creates a new ticket. Each ticket card shows the client, a brief summary, a priority/status label (for example Urgent or Pending), and who it's assigned to (or Not Assigned).
+
+Selecting a ticket opens Ticket Detai
