@@ -53,4 +53,11 @@ Three shortcut cards: Ticket History, Request a Ticket, and Knowledge Base.
 Recent Activity table showing description, ticket ID, created date, and status (Open, In Progress, or Closed) for their latest tickets.
 A profile avatar in the top right.
 
+<img width="1600" height="1137" alt="request" src="https://github.com/user-attachments/assets/e077ab00-943c-48f8-b3e7-db56ccc2bb35" />
+
+Request a Ticket frame
+
+A form with email, first name, last name, subject, and a free-text description, plus a Create Ticket button. Creating the ticket sends the customer back to the Customer Dashboard (3), where the new ticket shows up in Recent Activity with an Open status. It also appears on the Team Dashboard (6) for support staff.
+
+
 
