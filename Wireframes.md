@@ -20,6 +20,8 @@ Selecting a ticket opens Ticket Detail
 
 <img width="1600" height="1137" alt="It team chat" src="https://github.com/user-attachments/assets/ce3f82c0-5f86-4e03-bf70-9737e6b31ad5" />
 
+IT team internal chat
+
 What it is: a shared chat for the support team, reached from Messages in the team dashboard sidebar. Staff use it to hand off tickets, ask each other for help, and share screenshots.
 Layout: sidebar of channels and DMs, a feed with text and screenshot messages, and a message bar with Send.
 Scenario: Alice gets stuck on Bob’s Blender install error, posts a screenshot in the chat, a teammate suggests a fix, and she takes it back to the ticket.
