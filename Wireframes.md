@@ -1,3 +1,1 @@
-export each frame as an image (Select frame > Export + > 0.5x or 0.75x or 1x PNG > Export [frame]). Upload the images into the wireframes wiki page in your GitHub repo. Edit the wiki page with the images, along with an explanation of the frames and how they relate to each other.
-
-One way you can demonstrate each wireframe is to walk through how to complete the goal of a scenario, step-by-step with all the wireframes described. However, you may use your judgment in how your wireframes might be best communicated to people outside of the UX team.
+<img width="1600" height="1137" alt="login" src="https://github.com/user-attachments/assets/576594f1-d589-42b7-bd07-75ae44004848" />
