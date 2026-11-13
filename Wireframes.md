@@ -36,6 +36,13 @@ Scenario: Alice opens it to push the Blender installer to Bob’s loaner laptop,
 
 <img width="1600" height="1137" alt="customerDashboard" src="https://github.com/user-attachments/assets/1c6150dd-47dc-4a78-b7e8-4e8a7f33bd16" />
 
+The customer’s message shows in blue on the left, and the team’s replies show in green on the right.
+The team member types in the Reply box and uses the right panel to see what’s already been tried. They also leave notes for whoever picks the ticket up next.
+If they need help, they use Add team member or go to the internal Team Chat (8), then come back and answer the customer.
+The customer sees each reply, and the ticket status on their dashboard updates as the team works it.
+
+<img width="1600" height="1137" alt="It team chat with customer" src="https://github.com/user-attachments/assets/0224beda-998c-4086-8479-30448c65cbac" />
+
 Customer Dashboard frame
 
 The customer's home base after logging in. It has:
