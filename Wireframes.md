@@ -3,3 +3,9 @@
 Login frame
 
 The entry point for everyone. Username and password fields, a Login button, a Forgot Password? link, and a Sign Up link for new users.
+
+<img width="1600" height="1137" alt="forgotpwd" src="https://github.com/user-attachments/assets/aa9ee6d1-f738-4cf7-9b21-07d9f51d220f" />
+
+Forgot Password frame
+
+The user enters their email and presses Reset Password. Per the annotation on the frame, they are then redirected and told they will receive an email with reset instructions. After that they return to Login
