@@ -10,11 +10,47 @@ The main purpose of this phase was to better understand these differences and de
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+* Competitive Analysis (phase2) [x03 Competitive Analysis]
+* Heuristic Evaluation (phaseI) [x06 Heuristic Evaluation]
+* Contains information about the following heuristics that were evaluated and given a rating from 1-10, where 1 means poor score, and 10 means excellent score:
+* Visibility of System Status
+* Match between system and the real world
+* User control and freedom
+* Consistency and standards
+* Error prevention
+* Recognition rather than recall
+* Flexibility and efficiency of use
+* Aesthetic and minimalist design
+* Help users recognize, diagnose, and recover from errors
+* Help and documentation
+* Cognitive Walkthrough (phaseII) [Slack message sent by Liam Lassonde - Cognitive Walkthrough.pdf]
+* Personas and Scenarios (phaseI) [x05 Personas and Scenarios]
+* Student UX evaluation of different Personas using Wireframes (phase2)
+* How many people were involved in providing data for that method?
+* Competitive Analysis, Heuristic Evaluation, personas and scenarios analysis = 3 people (Alexes, Kynshyn, Anna)
+* Cognitive walkthrough = 1 student feedback following one persona (Bob)
+
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+* Competitive analysis included research online regarding potential competitors, website such as https://kayako.com/blog/best-ticketing-system/, current university ticketing system at Chico State used https://support.csuchico.edu/TDClient/1984/Portal/Requests/ServiceCatalog, were evaluated and compared. Information was collected regarding product, strengths and weaknesses, quality, price, platform supported on, which were used to come up with recommendations that can be used in our sketch, wireframe, and future prototype.
+* Heuristic evaluation focused on one competitor from competitive analysis called Zendesk, three different evaluators browsed through user-end and admin-end features, scoring from a score 1 to 10 (1 means Poor score and 10 means excellent score) overall for each heuristic metric, and an average of those scores was taken among the three and picked as our final score for heuristic evaluation: 
+* * Visibility of System Status
+* * Match between system and the real world
+* * User control and freedom
+* * Consistency and standards
+* * Error prevention
+* * Recognition rather than recall
+* * Flexibility and efficiency of use
+* * Aesthetic and minimalist design
+* * Help users recognize, diagnose, and recover from errors
+* * Help and documentation
+* Cognitive walkthrough included providing information from Persona and Scenarios information, including figma workboard including the wireframes for each Persona and Scenario. One student evaluated Bob’s persona and scenario and came up with recommendations and feedback that will be used to improve the current experience.
+* Three people worked on persona and scenarios coming up with four different personas: IT team member, normal university student, university faculty, guest visitor coming up with different scenarios with what they potentially struggle with.
+* Summarize the result to each datum
+* BetterTicket addresses the need for different types of users within an enterprise or university, addressing potential issues faced by users while using solutions from other competitors, is easy to navigate and understand for different user background with some improvements involving clarity for wordings used across different pages, and integration of features such as notifications when a request is sent, providing them immediate feedback
+
+
 
 ## Conclusions
 
