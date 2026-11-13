@@ -16,4 +16,17 @@ Team Dashboard frame
 
 The team's view of all tickets. A sidebar links to Tickets, Apps/tools, Messages, and Voice Channel, and a + button creates a new ticket. Each ticket card shows the client, a brief summary, a priority/status label (for example Urgent or Pending), and who it's assigned to (or Not Assigned).
 
-Selecting a ticket opens Ticket Detai
+Selecting a ticket opens Ticket Detail
+
+<img width="1600" height="1137" alt="customerDashboard" src="https://github.com/user-attachments/assets/1c6150dd-47dc-4a78-b7e8-4e8a7f33bd16" />
+
+Customer Dashboard frame
+
+The customer's home base after logging in. It has:
+
+Search for Issue bar at the top for looking up problems quickly.
+Three shortcut cards: Ticket History, Request a Ticket, and Knowledge Base.
+Recent Activity table showing description, ticket ID, created date, and status (Open, In Progress, or Closed) for their latest tickets.
+A profile avatar in the top right.
+
+
