@@ -20,12 +20,19 @@ Selecting a ticket opens Ticket Detail
 
 <img width="1600" height="1137" alt="It team chat" src="https://github.com/user-attachments/assets/ce3f82c0-5f86-4e03-bf70-9737e6b31ad5" />
 
-IT team internal chat
+IT team internal chat frame
 
 What it is: a shared chat for the support team, reached from Messages in the team dashboard sidebar. Staff use it to hand off tickets, ask each other for help, and share screenshots.
 Layout: sidebar of channels and DMs, a feed with text and screenshot messages, and a message bar with Send.
 Scenario: Alice gets stuck on Bob’s Blender install error, posts a screenshot in the chat, a teammate suggests a fix, and she takes it back to the ticket.
 
+IT team tool/application frame
+
+<img width="1600" height="1137" alt="IT tool page" src="https://github.com/user-attachments/assets/8efa9d1e-1c20-4c0c-a2fc-d2f59c86d581" />
+
+What it is: a launchpad for the tools the support team uses to resolve tickets, so they don’t need a pile of bookmarks.
+Layout: a 3x3 grid of cards, each with an icon or preview and a label (I made up examples like Remote Desktop, Password Reset, and Software Deployment).
+Scenario: Alice opens it to push the Blender installer to Bob’s loaner laptop, then logs what she did on the ticket.
 
 <img width="1600" height="1137" alt="customerDashboard" src="https://github.com/user-attachments/assets/1c6150dd-47dc-4a78-b7e8-4e8a7f33bd16" />
 
