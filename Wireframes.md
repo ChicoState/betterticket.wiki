@@ -59,5 +59,12 @@ Request a Ticket frame
 
 A form with email, first name, last name, subject, and a free-text description, plus a Create Ticket button. Creating the ticket sends the customer back to the Customer Dashboard (3), where the new ticket shows up in Recent Activity with an Open status. It also appears on the Team Dashboard (6) for support staff.
 
+<img width="1600" height="1137" alt="knowledgebase" src="https://github.com/user-attachments/assets/1216e4a3-6257-4139-8b9f-3774ec3b2d63" />
+
+Knowledge Base frame
+
+Self-service help articles, with a category filter (shown here as "Software and Installation"). The goal is that customers can fix common problems themselves before opening a ticket. If nothing helps, they go to Request a Ticket
+
+
 
 
