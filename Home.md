@@ -11,7 +11,8 @@ BetterTicket is an IT help desk ticketing system designed to simplify ticket cre
 * [Personas and Scenarios](https://github.com/ChicoState/betterticket/wiki/Personas-and-Scenarios)
 * [Sketches and Diagrams](https://github.com/ChicoState/betterticket/wiki/Sketches)
 * [Wireframes](https://github.com/ChicoState/betterticket/wiki/Wireframes) 
-* [Prototype](https://github.com/ChicoState/betterticket/wiki/Prototype) 
+* [Prototype - End User](https://www.figma.com/design/wqSCYSCD8RkyAeEvLE7oRH/Prototype?node-id=2073-8435&t=QnmLHkQrBIqHpvwc-1) 
+* [Prototype - IT Admin](https://www.figma.com/design/wqSCYSCD8RkyAeEvLE7oRH/Prototype?node-id=2073-13727&t=QnmLHkQrBIqHpvwc-1)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 ### Executive Summary: 
