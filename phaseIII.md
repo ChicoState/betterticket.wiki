@@ -74,32 +74,34 @@ The collected information was later organized into an anonymized data collection
 
 
 ## Findings
+
 The usability study had positive results for most of the features tested on both sides of BetterTicket. A total of six participants (n=6) took part in the study. Participants were able to complete most of the tasks and generally described the interface as easy to navigate and understand. The ratings were also consistently high across most of the tested features, with a few areas receiving lower ratings because participants experienced more difficulty.
 
 ### User-End Findings
 
-The user side received high ratings for most of the tasks. Login/Sign Up, Forgot Password, Create New Ticket, Access Previous Tickets, Search Knowledge Base, View Recent Tickets, Change Notifications, and identifying an AI or human response each received an average rating of **5.0 out of 5**. Participants were able to find these features without much difficulty.
+The user side received high ratings for most of the tasks. Login/Sign Up, Forgot Password, Create New Ticket, Access Previous Tickets, Search Knowledge Base, View Recent Tickets, and Change Notifications each received an average rating of **5.0 out of 5**. Participants were able to find these features without much difficulty.
 
-Finding the ticket status, updating the profile, and navigating the ticket workflow each received an average rating of **4.75 out of 5**. Resolving a ticket received an average rating of 4.5 out of 5. There were some smaller issues even though participants were still able to complete these tasks. One participant noticed a typo on the profile page, and some interactions were affected by limitations of the Figma prototype.
+Finding the ticket status received an average rating of **4.5 out of 5**. Updating the profile received an average rating of **4.83 out of 5**, and navigating the ticket workflow received an average rating of **4.67 out of 5**. Identifying an AI or human response received an average rating of **4.5 out of 5**. Resolving a ticket received an average rating of **4.17 out of 5**. There were some smaller issues even though participants were still able to complete these tasks. One participant noticed a typo on the profile page, and some interactions were affected by limitations of the Figma prototype.
 
-The Follow-Up Comment task received the lowest user-side rating at **3.75 out of 5**. One participant described adding a comment as the most difficult part of the system. Another participant completed the task but had to navigate through multiple screens to reach the comment feature. This workflow required more effort compared to most of the other user tasks.
+The Follow-Up Comment task received an average rating of **4.17 out of 5**. One participant described adding a comment as the most difficult part of the system. Another participant completed the task but had to navigate through multiple screens to reach the comment feature. This workflow required more effort compared to most of the other user tasks.
 
 Ticket creation was one of the stronger parts of the user interface. Participants were able to find the feature and complete the ticket creation process successfully. The Knowledge Base, Ticket History, profile settings, and notification settings were also generally easy to locate. Most of the difficulty on the user side was limited to smaller parts of the ticket interaction process rather than the main navigation.
 
 ### IT/Admin Findings
 
-The IT/Admin side also received high ratings for most of its tasks. Login/Sign Up, View Open Tickets, Open Specific Ticket, Respond to User, Resolve Ticket, View Messages/Teams, and Access Apps/Tools each received an average rating of **5.0 out of 5**.
+The IT/Admin side also received high ratings for most of its tasks. Login/Sign Up, View Open Tickets, Open Specific Ticket, Respond to User, Resolve Ticket, and Access Apps/Tools each received an average rating of **5.0 out of 5**. View Messages/Teams received an average rating of **4.83 out of 5**.
 
-Reviewing User/Ticket Information received an average rating of **4.5 out of 5**. Handling follow-up communication also received **4.5 out of 5**, and the overall Admin ticket workflow received **4.5 out of 5**. Participants were generally able to find the information and controls needed to work with a ticket.
+Reviewing User/Ticket Information received an average rating of **4.67 out of 5**. Handling follow-up communication also received **4.67 out of 5**, and the overall Admin ticket workflow received **4.33 out of 5**. Participants were generally able to find the information and controls needed to work with a ticket.
 
-Updating Ticket Status received the lowest Admin rating at 3.75 out of 5. Some participants found the controls without difficulty, while others found the different ticket statuses less clear. The option for marking a ticket as resolved was easier to identify than some of the other status options.
+Updating Ticket Status received the lowest Admin rating at **4.0 out of 5**. Some participants found the controls without difficulty, while others found the different ticket statuses less clear. The option for marking a ticket as resolved was easier to identify than some of the other status options.
 
 The ticket page provided participants with the information needed to understand and respond to a support request, but some feedback suggested that important information about the issue could be easier to notice. Some information was contained within the conversation or timeline when it could have been separated into a more noticeable section. Other feedback included adding a collapse option for the Admin sidebar and making changes to the visual theme.
 
 ### Trends Across the Study
+
 Most of the main BetterTicket workflows received high ratings. Participants had little difficulty creating tickets, finding existing tickets, searching the Knowledge Base, responding to users, or resolving support requests.
 
-The Follow-Up Comment workflow on the user side and Update Ticket Status on the IT/Admin side both received an average rating of **3.75 out of 5**, making them the lowest-rated tasks. Participants could still complete these tasks, but they were less direct or clear than other parts of the prototype.
+The Follow-Up Comment workflow on the user side received an average rating of **4.17 out of 5**, while Update Ticket Status on the IT/Admin side received an average rating of **4.0 out of 5**, making them the lowest-rated tasks. Participants could still complete these tasks, but they were less direct or clear than other parts of the prototype.
 
 The main structure of BetterTicket was understandable to participants, while a few specific parts of the ticket workflow required more effort. The anonymized spreadsheet containing participant task results, comments, and ratings can be found here: [UX Data Collection for BetterTicket.xlsx](https://csuchico-my.sharepoint.com/:x:/g/personal/agonzalez81_csuchico_edu/cQo5OMTBrUslRaomYyMHaJEGEgUDCtrS4FsQ9omIu5x8ZjCYow).
 
