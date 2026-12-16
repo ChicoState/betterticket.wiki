@@ -115,4 +115,4 @@ All in all, on both IT-admin and user end the prototype was easy and understanda
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+The study had a limited number of student participants (n=6) who had worked with similar systems previously in a way and does not fully represent how a user unfamiliar with this kind of system would interact with it. In addition, some features had limitations during the prototype like viewing ticket history for different kinds of tickets or requiring to create a new ticket all over again through interaction which would not be the case beyond figma prototype. Furthermore, the limited number of tasks assigned might have missed additional evaluation such as editing knowledge base, which would require further testing to find issues in future.
