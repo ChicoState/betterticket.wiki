@@ -3,9 +3,9 @@
 BetterTicket is an IT help desk ticketing system designed to simplify ticket creation, tracking, and communication between users and IT staff.  The goal of this product is to improve IT efficiency through a cleaner system, easier workflows, clearer updates, and faster response times for users.
 
 # UX Team Members
-* [Anna Sehgal](https://annasehgal.github.io/ux-annasehgal/) - Contributed to competitive analysis, heuristic evaluation and analysis, initial and converged sketches with descriptions, personas and scenarios, findings related to personas and scenarios, the methods section, the report, and introduction on main page, sorted the structure of wiki pages.
-* [Alexes Gonzalez](https://sudo-ag.github.io/ux-journal-sudo-ag/) - Contributed to competitive analysis, heuristic evaluation of Zendesk, helped write the Phase I introduction, caveats, and main page Executive summary, worked with Personas and scenarios creation.
-* [Kenshin Kt Chue](https://kkchue.github.io/ux-kkchue/) - Contributed to the competitive analysis of existing IT ticketing systems, conducted a heuristic evaluation of Zendesk, helped write the Phase I Findings and Conclusions sections, and reviewed the project documentation for errors and improvements.
+* [Anna Sehgal](https://annasehgal.github.io/ux-annasehgal/) - Contributed to competitive analysis, heuristic evaluation and analysis, initial and converged sketches with descriptions, personas and scenarios, findings related to personas and scenarios, the methods section, the report, and introduction on main page, sorted the structure of wiki pages, worked on user-end wireframes, performed user testing, worked on prototype on both user and IT-end.
+* [Alexes Gonzalez](https://sudo-ag.github.io/ux-journal-sudo-ag/) - Contributed to competitive analysis, heuristic evaluation of Zendesk, helped write the Phase I introduction, caveats, and main page Executive summary, worked with Personas and scenarios creation, worked on testing, made IT-end wireframes.
+* [Kenshin Kt Chue](https://kkchue.github.io/ux-kkchue/) - Contributed to the competitive analysis of existing IT ticketing systems, conducted a heuristic evaluation of Zendesk, helped write the Phase I Findings and Conclusions sections, and reviewed the project documentation for errors and improvements, worked on user end wireframes, and testing.
 
 # User-Centered Design Artifacts
 * [Personas and Scenarios](https://github.com/ChicoState/betterticket/wiki/Personas-and-Scenarios)
