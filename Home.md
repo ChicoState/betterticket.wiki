@@ -36,6 +36,7 @@ BetterTicket UX team began the visual development of the prototype through the m
 # Phase III: Prototypes and User Testing
 ### Executive Summary
 
-!!!Put phase II Executive Summary here!!!
+BetterTicket is an IT help desk app that lets users send in support requests and lets IT staff manage them in one place. For Phase III we tested our BetterTicket prototype to see how people actually use it and figure out what works and what doesn't. We had six participants (n=6), and they tested both the user side and the IT/Admin side in our Figma prototype. Each person went through a list of tasks, talked through what they were doing as they went, and then answered some follow-up questions at the end.Most of the prototype did well. People got through almost all the tasks and said the interface was easy to get around, and most features scored close to 5.0 out of 5. Two things scored lower: leaving a follow-up comment on the user side, and updating ticket status on the admin side, both at 3.75 out of 5. People could still do them, they just weren't as quick or obvious as the rest. The main stuff (making a ticket, finding it, replying, closing it out) was clear for everyone. Our recommendations are mostly about fixing those two weak spots without messing with the parts that already work
+
 
 [Full phase III report](https://github.com/ChicoState/betterticket/wiki/phaseIII/)
